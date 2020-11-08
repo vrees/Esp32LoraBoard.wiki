@@ -10,5 +10,5 @@ Welcome to the Esp32LoraBoard wiki!
 ## To be done in next Version
 * Undo Error documented in 1
 
-Feature Request## 
+## Feature Request
 * 1 MB PullUp for RotarySwitch in order to get uses as WakeUp Button
